@@ -1,0 +1,36 @@
+.container-fluid {
+  background-image: url("image/pink.jpeg");
+  background-size: cover;        /* fill the navbar */
+  background-position: center;   /* center image */
+  background-repeat: no-repeat;
+}
+.gradient-background {
+  background: linear-gradient(
+    300deg,
+    #fff1f2,   /* very light pink */
+    #fce7f3,   /* baby pink */
+    #fbcfe8    /* soft rose */
+  );
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+}
+
+.container1-fluid{
+  background-image: url("image/blue.jpeg");
+  background-size: cover;        /* fill the navbar */
+  background-position: center;   /* center image */
+  background-repeat: no-repeat;
+}
+.view{
+  background-image: url("image/blue.jpeg");
+  background-size: cover;        /* fill the navbar */
+  background-position: center;   /* center image */
+  background-repeat: no-repeat;
+}
+.card-img-top {
+  height: 225px;
+  object-fit: cover;
+}
+
+
+

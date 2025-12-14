@@ -1,0 +1,43 @@
+<style>
+body{
+  background-image: url("/image/pinkchess.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* CARD CENTERING */
+.card.container{
+  max-width: 500px;
+  margin: 40 auto;      /* centers the card */
+  padding: 0px;
+  text-align: center;     /* centers text + image */
+  border-radius: 15px;
+}
+
+/* IMAGE SIZE + CENTER */
+.recipe-img{
+  width: 100%;            /* takes card width */
+  max-width: 900px;       /* limits size */
+  height: 700px;          /* fixed height */
+  object-fit: cover;      /* prevents stretching */
+  display: block;
+  margin: 0 auto 20px;    /* center image */
+  border-radius: 12px;
+}
+</style>
+
+  <!-- Delete Form -->
+<!-- Delete button using GET request -->
+<a href="/recipes/<%= recipe.id %>/delete" class="btn btn-danger">🗑 Delete</a>
+
+
+
+<div class="card container ">
+  <h2><%= recipe.name %></h2>
+  <img class="recipe-img" src="<%= recipe.image %> ">
+
+  <p><%= recipe.desc %></p>
+
+  <a href="/recipes">⬅ Back</a>
+</div>
